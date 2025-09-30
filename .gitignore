@@ -1,0 +1,70 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/          # اگر از پوشهٔ .env استفاده کردی
+.env
+env.bak
+venv.bak
+
+# Editor/IDE
+.vscode/
+.idea/
+*.sublime-workspace
+*.sublime-project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and databases
+*.log
+*.sqlite3
+*.db
+
+# Build / distribution
+dist/
+build/
+*.egg-info/
+
+# Python packaging
+pip-wheel-metadata/
+__pypackages__/
+
+# Generated files / local data
+sessions.json
+chat_files/
+*.pyc
+
+# Secrets / local config
+*.secret
+*.key
+secrets.json
+
+# Jupyter
+.ipynb_checkpoints
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# PyInstaller
+#  Usually these files are written by a python script from a template
+*.manifest
+*.spec
+
+# Coverage
+.coverage
+htmlcov/
+
+# Test / caches
+pytest_cache/
+nose2-junit-output.xml
+
+# OS specific IDE
+.vagrant/
